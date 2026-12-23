@@ -224,22 +224,22 @@ export const portfolio: Portfolio = {
       code: "https://github.com/AritraRoy0/StreetLevel",
     },
     {
-      title: "Watchlist",
-      subtitle: "Movie & TV show tracker",
+      title: "PySentinel",
+      subtitle: "Python security scanner",
       description:
-        "A full-stack app for tracking what to watch across streaming platforms, with user accounts, watch status, and filtering by status and media type.",
+        "Built and deployed as sole developer: a web app that scans Python projects for vulnerable packages and insecure code, then explains how to fix each problem.",
       highlights: [
-        "Express REST API on MySQL with create, update, delete, and filter endpoints, each scoped to the signed-in user's own items.",
-        "JWT authentication with bcrypt password hashing.",
+        "Static analysis engine that checks code without running it, with 10 rules mapped to CWE categories such as SQL injection, hard-coded secrets, and unsafe deserialization.",
+        "Cut dependency lookup time by about 60% (6.2 to 2.5 seconds) by fetching OSV.dev advisories in parallel, backed by 187 pytest tests.",
       ],
-      tags: ["Next.js", "TypeScript", "Express.js", "MySQL", "JWT"],
-      image: "/projects/watchlist-home.png",
-      demo: "https://watchlist-ruddy-one.vercel.app",
-      code: "https://github.com/AritraRoy0/watchlist",
+      tags: ["Python", "Django REST Framework", "PostgreSQL", "Next.js", "TypeScript", "pytest"],
+      image: "/projects/pysentinel-report.png",
+      demo: "https://pysentinel.vercel.app",
+      code: "https://github.com/AritraRoy0/py_sentinel",
     },
   ],
 
   education: [
-    { school: "Princeton University", degree: "B.S.E. in Computer Science", year: "2026" },
+    { school: "Princeton University", degree: "B.S.E. in Computer Science", year: "2021 – Dec 2026" },
   ],
 };
