@@ -240,6 +240,6 @@ export const portfolio: Portfolio = {
   ],
 
   education: [
-    { school: "Princeton University", degree: "B.S.E. in Computer Science", year: "2026" },
+    { school: "Princeton University", degree: "B.S.E. in Computer Science", year: "2021 – Dec 2026" },
   ],
 };
